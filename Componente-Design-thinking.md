@@ -17,3 +17,7 @@
 - Pérdida de cliente, caída en las venta, aumento de precios.
 - Jornadas de trabajo excesivas y desgastantes.
 - quejas, reclamos, discusiones, malas calificaciones para el local. 
+
+## Cinco por qué
+[Documentación](https://docs.google.com/spreadsheets/d/1Tx2HNAn_17vu3ZHOW3wuYlcPiI0xXcPF-zmM1mcUV7Y/edit)
+
